@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PDFExcess — Support / 技术支持</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1020;
+      --surface: #131a30;
+      --border: rgba(255, 255, 255, 0.1);
+      --text: #f3f6ff;
+      --muted: #a6b2d1;
+      --accent: #7aa7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+    .brand { letter-spacing: 0.2em; font-size: 13px; color: var(--accent); font-weight: 600; }
+    h1 { font-size: 30px; margin: 10px 0 8px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin-top: 20px;
+    }
+    h2 { font-size: 17px; margin: 0 0 8px; }
+    p, li { color: var(--muted); }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    a { color: var(--accent); text-decoration: none; }
+    .button { display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 12px; background: var(--accent); color: #081022; font-weight: 600; }
+    footer { margin-top: 32px; font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand">PDFEXCESS</div>
+    <h1>Support / 技术支持</h1>
+    <p>PDFExcess is a fast, local-only iPhone PDF page extractor. Open a PDF, preview page thumbnails, select pages or ranges (like <code>1-20,25,40-60</code>), and export a clean new PDF without uploading your document anywhere.</p>
+
+    <section class="card">
+      <h2>FAQ / 常见问题</h2>
+      <ul>
+        <li><strong>How do export credits work?</strong> Importing, previewing, and selecting pages are free. Saving one extracted PDF consumes one single-export credit purchased through Apple In-App Purchase. Cancelled or failed saves keep your unused credit.</li>
+        <li><strong>Do my PDFs ever leave my device?</strong> No. All PDF reading and page extraction happen locally on your iPhone using PDFKit. Original PDFs are never overwritten.</li>
+        <li><strong>Export credit balance &amp; devices:</strong> Credits are stored locally on the device in Keychain and are not synced across devices. Use "Check purchases / retry" in the app if a purchase was interrupted.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Contact / 问题反馈</h2>
+      <p>Need help or found a bug? Open an issue on GitHub (please do not post private PDFs, passwords, or payment details).</p>
+      <a class="button" href="https://github.com/Rookiei1/self-discipline-check-site/issues">Open Support Issue / 提交问题</a>
+    </section>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy / 隐私政策</a>
+    </footer>
+  </main>
+</body>
+</html>
